@@ -1,6 +1,6 @@
 #!/bin/bash
 
-pyinstaller --onefile \
+python3 -m PyInstaller --onefile \
   --hidden-import torch \
   --hidden-import torch.serialization \
   --hidden-import torch._C \
